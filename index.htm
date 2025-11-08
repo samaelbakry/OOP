@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- primary font via CDN -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+    <!-- favicon -->
+     <link rel="shortcut icon" href="./img/game-controller.png" type="image/x-icon">
+    <!-- Font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <!-- Main css -->
+    <link rel="stylesheet" href="./css/main.css">
+    <title>Are you ready ?</title>
+</head>
+
+
+<body>
+    <header></header>
+    <section class="home-section">
+        <div
+            class="wrapper w-75  rounded-3 py-lg-2 d-flex flex-wrap gap-2 align-items-center justify-content-between position-relative start-50 translate-middle">
+            <h3 class="mx-lg-2 fw-bold">
+                <img src="./img/logo-sm.png" alt="" width="50px" class="py-0 rounded-2"> Game Reviews
+            </h3>
+            <!-- Nav tabs -->
+            <ul class="nav nav-tabs" id="myTab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active " id="mmorpg-tab" data-bs-toggle="tab" data-category="mmorpg"
+                        type="button" role="tab" aria-controls="mmorpg" aria-selected="true">mmorpg</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="shooter-tab" data-bs-toggle="tab" data-category="shooter" type="button"
+                        role="tab" aria-controls="shooter" aria-selected="false">shooter</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="sailing-tab" data-bs-toggle="tab" data-category="sailing" type="button"
+                        role="tab" aria-controls="sailing" aria-selected="false">sailing</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="permadeath-tab" data-bs-toggle="tab" data-category="permadeath"
+                        type="button" role="tab" aria-controls="permadeath" aria-selected="false">permadeath</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="superhero-tab" data-bs-toggle="tab" data-category="superhero"
+                        type="button" role="tab" aria-controls="superhero" aria-selected="false">superhero</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="pixel-tab" data-bs-toggle="tab" data-category="pixel" type="button"
+                        role="tab" aria-controls="pixel" aria-selected="false">pixel</button>
+                </li>
+            </ul>
+        </div>
+       <!-- loading screen -->
+        <div class="loading d-flex justify-content-center align-items-center position-absolute top-0 bottom-0 start-0 end-0 d-none bg-black bg-opacity-50">
+            <div class="loader"></div>
+        </div>
+
+        <!-- Tab panes -->
+        <div class="tab-content">
+            <div class="tab-pane active" id="mmorpg" role="tabpanel" aria-labelledby="mmorpg-tab" tabindex="0">
+                <div class="container">
+                    <div class="row rowData g-5">
+                        <!-- Dynamic content rendering generated through array iteration (mapping) -->
+                    </div>
+                </div>
+            </div>
+            <div class="tab-pane" id="shooter" role="tabpanel" aria-labelledby="shooter-tab" tabindex="0">
+                <div class="container">
+                    <div class="row rowData">
+
+                        <!-- Dynamic content rendering generated through array iteration (mapping) -->
+                    </div>
+                </div>
+            </div>
+            <div class="tab-pane" id="sailing" role="tabpanel" aria-labelledby="sailing-tab" tabindex="0">.
+                <div class="container">
+                    <div class="row rowData">
+                        <!-- Dynamic content rendering generated through array iteration (mapping) -->
+                    </div>
+                </div>
+            </div>
+            <div class="tab-pane" id="permadeath" role="tabpanel" aria-labelledby="permadeath-tab" tabindex="0">
+                <div class="container">
+                    <div class="row rowData">
+                        <!-- Dynamic content rendering generated through array iteration (mapping) -->
+                    </div>
+                </div>
+            </div>
+            <div class="tab-pane" id="superhero" role="tabpanel" aria-labelledby="superhero-tab" tabindex="0">
+                <div class="container">
+                    <div class="row rowData">
+                        <!-- Dynamic content rendering generated through array iteration (mapping) -->
+                    </div>
+                </div>
+            </div>
+            <div class="tab-pane" id="pixel" role="tabpanel" aria-labelledby="pixel-tab" tabindex="0">
+                <div class="container">
+                    <div class="row rowData">
+                        <!-- Dynamic content rendering generated through array iteration (mapping) -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section>
+        <!-- Button trigger modal generated through JS -->
+        <!-- Modal -->
+        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-xl ">
+                <div class="modal-content  rounded-3 w-100 ">
+                    <div class="modal-body d-flex align-content-center w-100 gap-4">
+                        <!-- Dynamic content rendering generated through JS -->
+                    </div>
+                    <div class="footer d-flex justify-content-center gap-4">
+                        <button type="button" class="btn btn-warning px-4 m-3" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+
+</html>

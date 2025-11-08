@@ -1,0 +1,117 @@
+/* //========= Configuration========// */
+* {
+  scroll-behavior: smooth;
+}
+::-webkit-scrollbar {
+  width: 8px; 
+}
+::-webkit-scrollbar-track {
+  background: #3a497b; 
+}
+::-webkit-scrollbar-thumb {
+  background-color: rgb(18, 18, 53);
+  border-radius: 10px;
+}
+body {
+  font-family: "Patrick Hand", cursive;
+  background-image: linear-gradient(rgb(9, 17, 39), black);
+  min-height: 100vh;
+}
+header {
+  background-image: url("../img/wraper.png");
+  min-height: 30vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* ========Navs and Tabs Config======== */
+.nav-tabs {
+  border: unset;
+}
+.nav-link {
+  color: aliceblue;
+  font-size: large;
+  text-transform: uppercase;
+}
+.nav-link:hover {
+  color: black;
+  border: unset;
+  isolation: unset;
+}
+
+.nav-tabs .nav-item.show .nav-link,
+.nav-tabs .nav-link.active {
+  background-color: unset;
+  border: unset;
+}
+.wrapper {
+  background-color: #3a497b;
+  color: aliceblue;
+  box-shadow: 0 4px 20px rgb(13, 19, 103);
+}
+/* =====Diplay Cards====== */
+.card {
+  background-color: transparent;
+  color: aliceblue;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  border: 1px rgba(128, 128, 128, 0.323) solid;
+  transition: all 0.5s;
+      height: 400px;
+
+}
+.card img {
+  transition: filter 1s;
+  filter: grayscale(0.9);
+  width: 100%;
+  object-fit: cover;
+}
+.card:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 10px rgba(13, 19, 103, 0.766);
+}
+.card:hover img {
+  transition: filter 1s;
+  filter: unset;
+}
+.modal-content {
+  box-shadow: 0 4px 10px rgba(13, 19, 103, 0.766);
+  background-image: linear-gradient(rgb(9, 17, 39), rgb(9, 17, 39)) !important;
+  backdrop-filter: blur(15px) !important;
+  color: white;
+  border: unset;
+}
+
+/* Loading Screen Animation */
+.loader {
+  width: 50px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  padding: 3px;
+  background: 
+    radial-gradient(farthest-side,#ffa516 95%,#0000) 50% 0/12px 12px no-repeat,
+    radial-gradient(farthest-side,#0000 calc(100% - 5px),#ffa516 calc(100% - 4px)) content-box;
+  animation: l6 2s infinite ;
+}
+@keyframes l6 {to{transform: rotate(1turn)}}
+
+/* =====Responsive Design====== */
+@media (max-width: 992px) {
+  .nav-tabs {
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+
+}
+@media (min-width: 1400px) {
+  .wrapper {
+    width: 65% !important;
+  }
+}
+
+
+
+
+
