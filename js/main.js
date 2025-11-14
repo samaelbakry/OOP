@@ -77,22 +77,33 @@ class Details{ // To Load Game Details Into Modal //
 
   displayDetails(){
       document.querySelector(".modal-body").innerHTML = `
-        <img src="${this.gameData.screenshots[0].image}" alt="game-img" class="w-50 h-50">
-         <div><h4 class="fw-bold mb-2">Game Name: ${this.gameData.title}</h4>
-         <p class="fw-light"><span class=" badge text-bg-secondary fs-6 fw-light">Description</span>: ${this.gameData.description.split(" ").slice(0, 60).join(" ")}</p>
-          <div class="d-flex flex-column gap-3 align-items-lg-start">
-          <span class=" badge text-bg-secondary fs-6 fw-light">Category: ${this.gameData.genre}</span>
-          <span class=" badge text-bg-secondary fs-6 fw-light">Platform: ${this.gameData.platform}</span>
-          <span class=" badge text-bg-secondary fs-6 fw-light">Status: ${ this.gameData.status}</span>
-           <a href="${this.gameData.game_url}" target="_blank" class="btn btn-primary mt-3">PLAY NOW</a>
-         </div>
-         </div>
-         `;
+          <div class="row align-items-center g-4">
+            <div class="col-12 col-md-6 text-center">
+             <img src="${this.gameData.screenshots[0].image}" 
+              alt="game-img" 
+               class="img-fluid rounded">
+              </div>
+            <div class="col-12 col-md-6">
+            <h4 class="fw-bold mb-2">Game Name: ${this.gameData.title}</h4>
+            <p class="fw-light">
+             <span class="badge text-bg-secondary fs-6 fw-light">Description</span>: 
+          ${this.gameData.description.split(" ").slice(0,60).join(" ")}
+        </p>
+          <div class="d-flex flex-column gap-3">
+          <span class="badge text-bg-secondary fs-6 fw-light">Category: ${this.gameData.genre}</span>
+          <span class="badge text-bg-secondary fs-6 fw-light">Platform: ${this.gameData.platform}</span>
+         <span class="badge text-bg-secondary fs-6 fw-light">Status: ${this.gameData.status}</span>
+         <a href="${this.gameData.game_url}" target="_blank" class="btn btn-primary mt-3">PLAY NOW</a>
+          </div>
+         
+       </div>
+     
+  </div>
+`;
   }
 }
 
 let gameDetails = new Details();
-
 
 
 

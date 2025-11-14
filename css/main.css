@@ -3,10 +3,10 @@
   scroll-behavior: smooth;
 }
 ::-webkit-scrollbar {
-  width: 8px; 
+  width: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #3a497b; 
+  background: #3a497b;
 }
 ::-webkit-scrollbar-thumb {
   background-color: rgb(18, 18, 53);
@@ -57,8 +57,7 @@ header {
   box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
   border: 1px rgba(128, 128, 128, 0.323) solid;
   transition: all 0.5s;
-      height: 400px;
-
+  min-height: 400px;
 }
 .card img {
   transition: filter 1s;
@@ -88,12 +87,21 @@ header {
   aspect-ratio: 1;
   border-radius: 50%;
   padding: 3px;
-  background: 
-    radial-gradient(farthest-side,#ffa516 95%,#0000) 50% 0/12px 12px no-repeat,
-    radial-gradient(farthest-side,#0000 calc(100% - 5px),#ffa516 calc(100% - 4px)) content-box;
-  animation: l6 2s infinite ;
+  background: radial-gradient(farthest-side, #ffa516 95%, #0000) 50% 0/12px 12px
+      no-repeat,
+    radial-gradient(
+        farthest-side,
+        #0000 calc(100% - 5px),
+        #ffa516 calc(100% - 4px)
+      )
+      content-box;
+  animation: l6 2s infinite;
 }
-@keyframes l6 {to{transform: rotate(1turn)}}
+@keyframes l6 {
+  to {
+    transform: rotate(1turn);
+  }
+}
 
 /* =====Responsive Design====== */
 @media (max-width: 992px) {
@@ -103,15 +111,9 @@ header {
     flex-wrap: wrap;
     gap: 5px;
   }
-
 }
 @media (min-width: 1400px) {
   .wrapper {
     width: 65% !important;
   }
 }
-
-
-
-
-
